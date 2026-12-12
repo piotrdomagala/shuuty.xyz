@@ -1,6 +1,6 @@
 # Privacy Policy of the Shuuty Mobile Application
 
-Last updated: October 17, 2026
+Last updated: December 12, 2026
 
 ## 1. Controller and contact details
 The personal data controller is **Shuuty Prosta Spółka Akcyjna**, ul. Południowa 13, 32-353 Trzyciąż, Poland, entered in the National Court Register under **KRS 0000947279**, tax identification number (NIP) **6372215912**, and statistical number (REGON) **52098153800000** (hereinafter “Shuuty,” “we,” or the “Controller”).
@@ -29,6 +29,13 @@ We process information needed to recognize entitlements, such as the product ide
 
 ### 2.4. Access to the device calendar
 When a user selects the feature for adding a specific meeting to the device calendar, the Application presents the system event-creation dialog and, depending on the operating system, requests permission to read and write the calendar. Granting this permission is voluntary. The Application accesses the calendar only at the user's express request to prepare the selected meeting and save it after confirmation in the system dialog. Refusing or withdrawing permission disables this feature but does not block other Application features. The contents of the device calendar are not sent to Shuuty's servers.
+
+### 2.5. Connections with AI assistants (ChatGPT, Claude)
+A user can connect their Shuuty account to an external AI assistant, such as ChatGPT or Claude. A connection is valid for 30 days, or 3 months in a supported version of the Application; the period is shown when the connection is approved in the Application. In AI connections the user can extend a connection by another 3 months ("Refresh access") or revoke it at any time.
+
+The assistant sees the tasks the user selects when connecting. It sees completed tasks (including earlier occurrences of repeating tasks) only if the user turns on the "Completed tasks" setting in AI connections; it is off by default. The same setting applies to the task assistant inside the Application. Tasks with AI blocked are never available. Turning the setting off does not delete data the AI provider has already received.
+
+Tasks proposed by the assistant arrive in the Application as drafts. A draft waits for the user's decision: accepting it creates a regular task, and when it is rejected the draft's content is deleted.
 
 ## 3. Purposes and legal bases
 We process data only to the extent required for the following purposes:
@@ -71,6 +78,8 @@ We do not apply one period to all data. Retention is determined by the purpose, 
 - a recording uploaded to a voice feature is retained temporarily and deleted after transcription. The transcript and content produced from it may remain if the user saves them in the Application;
 - subscription, transaction, complaint, and correspondence information is retained for the time needed to handle the matter, meet legal obligations, and protect legal claims;
 - technical and security logs are retained for a period justified by diagnostics, service protection, and abuse detection, and are then deleted or anonymized;
+- a connection with an AI assistant expires 30 days or 3 months after approval or the last refresh, unless the user revokes it earlier;
+- task drafts from an AI assistant are kept until the user's decision (acceptance or rejection), no longer than the account; the content of a rejected draft is deleted in the regular cleanup cycle;
 - external providers apply their own periods consistent with their role, agreements, and applicable law.
 
 ## 7. User rights

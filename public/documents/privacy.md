@@ -1,6 +1,6 @@
 # Polityka prywatności aplikacji mobilnej Shuuty
 
-Ostatnia aktualizacja: 17 października 2026 r.
+Ostatnia aktualizacja: 12 grudnia 2026 r.
 
 ## 1. Administrator i dane kontaktowe
 Administratorem danych osobowych jest **Shuuty Prosta Spółka Akcyjna**, ul. Południowa 13, 32-353 Trzyciąż, Polska, wpisana do Krajowego Rejestru Sądowego pod numerem **KRS 0000947279**, NIP **6372215912**, REGON **52098153800000** (dalej „Shuuty”, „my” lub „Administrator”).
@@ -29,6 +29,13 @@ Przetwarzamy informacje potrzebne do rozpoznania uprawnień, takie jak identyfik
 
 ### 2.4. Dostęp do kalendarza urządzenia
 Gdy użytkownik wybierze w Aplikacji funkcję dodania konkretnego spotkania do kalendarza urządzenia, Aplikacja wyświetla systemowy dialog utworzenia wydarzenia i - zależnie od systemu - prosi o uprawnienie do odczytu i zapisu kalendarza. Udzielenie tego uprawnienia jest dobrowolne. Aplikacja korzysta z dostępu do kalendarza wyłącznie na wyraźne żądanie użytkownika, aby przygotować wybrane spotkanie i zapisać je po potwierdzeniu w systemowym dialogu. Odmowa lub cofnięcie uprawnienia wyłącza tę funkcję, ale nie blokuje pozostałych funkcji Aplikacji. Treść kalendarza urządzenia nie jest wysyłana na serwery Shuuty.
+
+### 2.5. Połączenia z asystentami AI (ChatGPT, Claude)
+Użytkownik może połączyć konto Shuuty z zewnętrznym asystentem AI, na przykład ChatGPT albo Claude. Połączenie jest ważne 30 dni, a w obsługiwanej wersji Aplikacji 3 miesiące; okres jest widoczny przy zatwierdzaniu połączenia w Aplikacji. W Połączeniach AI użytkownik może przedłużyć połączenie o kolejne 3 miesiące („Odśwież dostęp”) albo w każdej chwili je cofnąć.
+
+Asystent widzi zadania, które użytkownik wybierze przy połączeniu. Zadania ukończone (także wcześniejsze wystąpienia zadań cyklicznych) widzi tylko wtedy, gdy użytkownik włączy ustawienie „Zadania ukończone” w Połączeniach AI; domyślnie jest ono wyłączone. To samo ustawienie dotyczy asystenta w zadaniu w Aplikacji. Zadania, w których zablokowano AI, nie są dostępne nigdy. Wyłączenie ustawienia nie usuwa danych, które dostawca AI już otrzymał.
+
+Zadania zaproponowane przez asystenta trafiają do Aplikacji jako szkice. Szkic czeka na decyzję użytkownika: akceptacja tworzy zwykłe zadanie, a po odrzuceniu treść szkicu jest usuwana.
 
 ## 3. Cele i podstawy prawne przetwarzania
 Przetwarzamy dane tylko w zakresie potrzebnym do poniższych celów:
@@ -71,6 +78,8 @@ Nie stosujemy jednego okresu do wszystkich danych. Ustalamy go na podstawie celu
 - plik nagrania przesłany do funkcji głosowej jest przechowywany tymczasowo i usuwany po transkrypcji. Transkrypcja i utworzone z niej treści mogą pozostać, jeżeli użytkownik zapisze je w Aplikacji;
 - informacje o subskrypcjach, transakcjach, reklamacjach i korespondencji są przechowywane przez czas potrzebny do obsługi sprawy, spełnienia obowiązków prawnych i zabezpieczenia roszczeń;
 - dzienniki techniczne i bezpieczeństwa są przechowywane przez okres uzasadniony diagnozą, ochroną usługi i wykrywaniem nadużyć, a następnie usuwane lub anonimizowane;
+- połączenie z asystentem AI wygasa po 30 dniach albo 3 miesiącach od zatwierdzenia lub ostatniego odświeżenia, chyba że użytkownik cofnie je wcześniej;
+- szkice zadań od asystenta AI są przechowywane do decyzji użytkownika (akceptacji albo odrzucenia), nie dłużej niż konto; treść odrzuconego szkicu jest usuwana w zwykłym cyklu porządkowania;
 - zewnętrzni dostawcy stosują własne okresy zgodne z ich rolą, umowami i obowiązującym prawem.
 
 ## 7. Prawa użytkownika
