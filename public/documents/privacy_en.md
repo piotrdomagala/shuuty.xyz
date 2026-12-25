@@ -1,6 +1,6 @@
 # Privacy Policy of the Shuuty Mobile Application
 
-Last updated: December 12, 2026
+Last updated: December 25, 2026
 
 ## 1. Controller and contact details
 The personal data controller is **Shuuty Prosta Spółka Akcyjna**, ul. Południowa 13, 32-353 Trzyciąż, Poland, entered in the National Court Register under **KRS 0000947279**, tax identification number (NIP) **6372215912**, and statistical number (REGON) **52098153800000** (hereinafter “Shuuty,” “we,” or the “Controller”).
@@ -37,6 +37,17 @@ The assistant sees the tasks the user selects when connecting. It sees completed
 
 Tasks proposed by the assistant arrive in the Application as drafts. A draft waits for the user's decision: accepting it creates a regular task, and when it is rejected the draft's content is deleted.
 
+### 2.6. AI features in the Application (OpenAI)
+Voice features, the AI agent, translations, and suggestions use OpenAI services. When the user selects such a feature, we send OpenAI the content needed for it to work:
+- **voice features:** the recording and its transcript and, when creating tasks, also the date and time zone;
+- **AI agent in a task:** the user's request, the task's content, dates, and settings, subtasks, place, discussion entries, participants' names and account identifiers, their status in the task, and the names, types, and sizes of attached files. We do not send the content of documents or photos;
+- **translations:** the content of the translated message or entry, including those written by another person;
+- **search in Discover, interest suggestions, and adding events from text:** the text the user types or pastes, for events also the date and time zone, and for interests a pseudonymous account identifier.
+
+In a supported version of the Application, we ask for consent before the user first uses voice, the AI agent, translations, or adding events from text. One consent covers all the features listed. Without it we do not send content to OpenAI. Search and interest suggestions then work without AI, like the rest of the Application. Consent can be withdrawn in Profile, under "AI and connections". Withdrawal applies from the next use and does not delete data OpenAI has already received.
+
+A task or message may contain data about other people, for example task participants. The task owner can turn off the AI agent and connected assistants for it.
+
 ## 3. Purposes and legal bases
 We process data only to the extent required for the following purposes:
 
@@ -52,7 +63,7 @@ We disclose data only to the extent required for the relevant purpose:
 - other Shuuty users when this follows from the feature and settings selected by the user, for example participation in a group, meeting, chat, or assigned task;
 - Apple, Google, and Meta/Facebook for sign-in or their platform functions, and Apple and Google also in connection with the App Store, Google Play, payments, and subscriptions;
 - **RevenueCat** to operate purchase information, entitlements, and subscription restoration;
-- **OpenAI** when the user selects a voice or AI feature; depending on the feature, the provider may receive a recording, transcript, query, and limited vocabulary context required to perform the request;
+- **OpenAI** when the user selects a voice or AI feature; depending on the feature, the provider may receive a recording, transcript, query, the content of a task and its discussion with participants' names, a translated message, and limited context required to perform the request. Section 2.6 describes the scope;
 - **Sentry** to detect and diagnose crashes and performance issues, based on Shuuty's legitimate interest in maintaining the security and reliability of the Application (Article 6(1)(f) GDPR). The data may include the Application and operating-system versions, device type, event time, error type and stack trace, performance traces, and a pseudonymous technical identifier. Shuuty's configuration disables default personally identifiable information, screenshots, and view hierarchy; the contents of tasks, messages, photos, and recordings are not intentionally attached to diagnostic reports;
 - **Expo**, Apple Push Notification service, and Firebase Cloud Messaging to deliver push notifications;
 - **Brevo** to send transactional messages such as email verification and password resets;
@@ -97,7 +108,7 @@ A rights request may be sent to **support@shuuty.com**. Before fulfilling it, we
 ## 8. Whether providing data is mandatory
 Data marked as required during registration, in particular data needed to authenticate the user, create the account, and confirm that the age requirement is met, is necessary to enter into and perform the agreement. Without it, creating or operating an account may not be possible.
 
-Profile data marked as optional, location, access to the camera, microphone, or photos, and the use of voice and AI features are voluntary. Refusing to provide them or withdrawing permission may prevent use of the specific feature but should not block other features that do not need that data.
+Profile data marked as optional, location, access to the camera, microphone, or photos, and the use of voice and AI features are voluntary. Refusing to provide them or withdrawing permission may prevent use of the specific feature but should not block other features that do not need that data. Refusing or withdrawing consent to AI features turns off only those features.
 
 ## 9. Automated decision-making
 Shuuty does not make decisions about users based solely on automated processing, including profiling, that produce legal effects or similarly significantly affect them.

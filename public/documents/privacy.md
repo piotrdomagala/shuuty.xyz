@@ -1,6 +1,6 @@
 # Polityka prywatności aplikacji mobilnej Shuuty
 
-Ostatnia aktualizacja: 12 grudnia 2026 r.
+Ostatnia aktualizacja: 25 grudnia 2026 r.
 
 ## 1. Administrator i dane kontaktowe
 Administratorem danych osobowych jest **Shuuty Prosta Spółka Akcyjna**, ul. Południowa 13, 32-353 Trzyciąż, Polska, wpisana do Krajowego Rejestru Sądowego pod numerem **KRS 0000947279**, NIP **6372215912**, REGON **52098153800000** (dalej „Shuuty”, „my” lub „Administrator”).
@@ -37,6 +37,17 @@ Asystent widzi zadania, które użytkownik wybierze przy połączeniu. Zadania u
 
 Zadania zaproponowane przez asystenta trafiają do Aplikacji jako szkice. Szkic czeka na decyzję użytkownika: akceptacja tworzy zwykłe zadanie, a po odrzuceniu treść szkicu jest usuwana.
 
+### 2.6. Funkcje AI w Aplikacji (OpenAI)
+Funkcje głosowe, Agent SI, tłumaczenia i podpowiedzi korzystają z usług OpenAI. Gdy użytkownik wybierze taką funkcję, przekazujemy OpenAI treść potrzebną do jej działania:
+- **funkcje głosowe:** nagranie i jego transkrypcję, a przy tworzeniu zadań także datę i strefę czasową;
+- **Agent SI w zadaniu:** polecenie użytkownika, treść, terminy i ustawienia zadania, podpunkty, miejsce, wpisy w dyskusji, nazwy i identyfikatory kont uczestników, ich status w zadaniu oraz nazwy, rodzaj i rozmiar załączonych plików. Treści dokumentów ani zdjęć nie przekazujemy;
+- **tłumaczenia:** treść tłumaczonej wiadomości lub wpisu, także napisanych przez inną osobę;
+- **wyszukiwanie w Odkrywaj, podpowiedzi zainteresowań i dodawanie wydarzeń z tekstu:** tekst wpisany lub wklejony przez użytkownika, przy wydarzeniach także datę i strefę czasową, a przy zainteresowaniach pseudonimowy identyfikator konta.
+
+W obsługiwanej wersji Aplikacji prosimy o zgodę przed pierwszym użyciem głosu, Agenta SI, tłumaczeń lub dodawania wydarzeń z tekstu. Jedna zgoda obejmuje wszystkie wymienione funkcje. Bez niej nie przekazujemy treści do OpenAI. Wyszukiwanie i podpowiedzi zainteresowań działają wtedy bez AI, tak jak pozostałe funkcje Aplikacji. Zgodę można wycofać w Profilu, w „AI i połączenia”. Wycofanie działa od następnego użycia i nie usuwa danych, które OpenAI już otrzymało.
+
+Treść zadania lub wiadomości może zawierać dane innych osób, na przykład uczestników zadania. Właściciel zadania może wyłączyć w nim Agenta SI i połączonych asystentów.
+
 ## 3. Cele i podstawy prawne przetwarzania
 Przetwarzamy dane tylko w zakresie potrzebnym do poniższych celów:
 
@@ -52,7 +63,7 @@ Dane przekazujemy wyłącznie w zakresie potrzebnym do danego celu:
 - innym użytkownikom Shuuty, jeśli wynika to z funkcji i ustawień wybranych przez użytkownika, na przykład udziału w grupie, spotkaniu, czacie albo przydzielonym zadaniu;
 - Apple, Google i Meta/Facebook w zakresie logowania lub funkcji ich platform, a Apple i Google także w związku z App Store, Google Play, płatnościami i subskrypcjami;
 - **RevenueCat** w celu obsługi informacji o zakupach, uprawnieniach i przywracaniu subskrypcji;
-- **OpenAI**, gdy użytkownik wybiera funkcję głosową lub AI; zależnie od funkcji dostawca może otrzymać nagranie, transkrypcję, treść zapytania i ograniczony kontekst słownikowy potrzebny do wykonania żądania;
+- **OpenAI**, gdy użytkownik wybiera funkcję głosową lub AI; zależnie od funkcji dostawca może otrzymać nagranie, transkrypcję, treść zapytania, treść zadania i dyskusji z nazwami uczestników, tłumaczoną wiadomość oraz ograniczony kontekst potrzebny do wykonania żądania. Zakres opisuje pkt 2.6;
 - **Sentry** w celu wykrywania i diagnozowania awarii oraz problemów z wydajnością, na podstawie prawnie uzasadnionego interesu Shuuty w zapewnieniu bezpieczeństwa i niezawodności Aplikacji (art. 6 ust. 1 lit. f RODO). Zakres może obejmować wersję Aplikacji i systemu, typ urządzenia, czas zdarzenia, rodzaj błędu i stos wywołań, ślady wydajności oraz pseudonimowy identyfikator techniczny. Konfiguracja Shuuty wyłącza wysyłanie domyślnych danych identyfikujących, zrzutów ekranu i hierarchii widoku; treści zadań, wiadomości, zdjęć i nagrań nie są celowo dołączane do zgłoszeń diagnostycznych;
 - **Expo**, Apple Push Notification service i Firebase Cloud Messaging w celu dostarczania powiadomień push;
 - **Brevo** w celu wysyłania wiadomości transakcyjnych, takich jak weryfikacja adresu e-mail i reset hasła;
@@ -97,7 +108,7 @@ Wniosek dotyczący praw można wysłać na **support@shuuty.com**. Przed realiza
 ## 8. Czy podanie danych jest obowiązkowe
 Dane oznaczone w procesie rejestracji jako wymagane, w szczególności dane potrzebne do uwierzytelnienia, utworzenia konta i potwierdzenia spełnienia wymogu wieku, są konieczne do zawarcia i wykonania umowy. Bez nich utworzenie lub obsługa konta może nie być możliwa.
 
-Dane profilu oznaczone jako opcjonalne, lokalizacja, dostęp do aparatu, mikrofonu lub zdjęć oraz użycie funkcji głosowych i AI są dobrowolne. Ich niepodanie albo cofnięcie uprawnienia może uniemożliwić korzystanie z konkretnej funkcji, ale nie powinno blokować pozostałych funkcji, które tych danych nie potrzebują.
+Dane profilu oznaczone jako opcjonalne, lokalizacja, dostęp do aparatu, mikrofonu lub zdjęć oraz użycie funkcji głosowych i AI są dobrowolne. Ich niepodanie albo cofnięcie uprawnienia może uniemożliwić korzystanie z konkretnej funkcji, ale nie powinno blokować pozostałych funkcji, które tych danych nie potrzebują. Odmowa lub wycofanie zgody na funkcje AI wyłącza tylko te funkcje.
 
 ## 9. Zautomatyzowane podejmowanie decyzji
 Shuuty nie podejmuje wobec użytkowników decyzji opartych wyłącznie na zautomatyzowanym przetwarzaniu, w tym profilowaniu, które wywoływałyby skutki prawne lub w podobny sposób istotnie na nich wpływały.
