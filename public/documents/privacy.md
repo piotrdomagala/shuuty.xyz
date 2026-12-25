@@ -40,7 +40,7 @@ Zadania zaproponowane przez asystenta trafiają do Aplikacji jako szkice. Szkic 
 ### 2.6. Funkcje AI w Aplikacji (OpenAI)
 Funkcje głosowe, Agent SI, tłumaczenia i podpowiedzi korzystają z usług OpenAI. Gdy użytkownik wybierze taką funkcję, przekazujemy OpenAI treść potrzebną do jej działania:
 - **funkcje głosowe:** nagranie i jego transkrypcję, a przy tworzeniu zadań także datę i strefę czasową;
-- **Agent SI w zadaniu:** polecenie użytkownika, treść i terminy zadania, podpunkty, miejsce, wpisy w dyskusji, nazwy uczestników i ich status w zadaniu oraz nazwy, rodzaj i rozmiar załączonych plików. Treści dokumentów ani zdjęć nie przekazujemy;
+- **Agent SI w zadaniu:** polecenie użytkownika, treść, terminy i ustawienia zadania, podpunkty, miejsce, wpisy w dyskusji, nazwy i identyfikatory kont uczestników, ich status w zadaniu oraz nazwy, rodzaj i rozmiar załączonych plików. Treści dokumentów ani zdjęć nie przekazujemy;
 - **tłumaczenia:** treść tłumaczonej wiadomości lub wpisu, także napisanych przez inną osobę;
 - **wyszukiwanie w Odkrywaj, podpowiedzi zainteresowań i dodawanie wydarzeń z tekstu:** tekst wpisany lub wklejony przez użytkownika, przy wydarzeniach także datę i strefę czasową, a przy zainteresowaniach pseudonimowy identyfikator konta.
 

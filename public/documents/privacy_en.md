@@ -40,7 +40,7 @@ Tasks proposed by the assistant arrive in the Application as drafts. A draft wai
 ### 2.6. AI features in the Application (OpenAI)
 Voice features, the AI agent, translations, and suggestions use OpenAI services. When the user selects such a feature, we send OpenAI the content needed for it to work:
 - **voice features:** the recording and its transcript and, when creating tasks, also the date and time zone;
-- **AI agent in a task:** the user's request, the task's content and dates, subtasks, place, discussion entries, participants' names and their status in the task, and the names, types, and sizes of attached files. We do not send the content of documents or photos;
+- **AI agent in a task:** the user's request, the task's content, dates, and settings, subtasks, place, discussion entries, participants' names and account identifiers, their status in the task, and the names, types, and sizes of attached files. We do not send the content of documents or photos;
 - **translations:** the content of the translated message or entry, including those written by another person;
 - **search in Discover, interest suggestions, and adding events from text:** the text the user types or pastes, for events also the date and time zone, and for interests a pseudonymous account identifier.
 
